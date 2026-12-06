@@ -72,7 +72,6 @@ eso {
     <td><ul>
       <li class="tabal"><a href="Bachillerato.html">Bachillerato</a></li>
     </ul></td>
-	  2 años.jpg
   </tr>
 </table>
 <p align="center" class="ROJO"><img src="IMAGENES/chicos.jpg" width="463" height="344" /></p>
