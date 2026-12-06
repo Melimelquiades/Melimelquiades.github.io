@@ -4,3 +4,4 @@ Bachillerato.jpg
 CHICAS.jpg
 Computo.jpg
 Logo cetec.jpg
+chicos.jpg
